@@ -1,23 +1,5 @@
 # foodweb.github.io
-Conversation opened. 1 read message.
 
-Skip to content
-Using Aischool.net Mail with screen readers
-ratay 
-
-3 of 7
-html website
-Inbox
-
-Ratay Lakhia <ratay.lakhia20@aischool.net>
-Attachments
-Sep 26, 2025, 7:52 AM
-to me
-
-
- One attachment
-  •  Scanned by Gmail
-nikunj.parmar@aischool.net. Press tab to insert.
 <html xmlns:o="urn:schemas-microsoft-com:office:office"
 xmlns:w="urn:schemas-microsoft-com:office:word"
 xmlns:m="http://schemas.microsoft.com/office/2004/12/omml"
